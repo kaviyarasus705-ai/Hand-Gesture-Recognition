@@ -1,0 +1,19 @@
+{
+  "num_classes": 3,
+  "total_samples": 4450,
+  "train_samples": 3337,
+  "test_samples": 1113,
+  "val_accuracy": 0.9811,
+  "val_loss": 0.0923,
+  "epochs_ran": 114,
+  "labels": [
+    "Open",
+    "Close",
+    "Pointer"
+  ],
+  "model_tflite_path": "C:\\Users\\Lenovo L580\\OneDrive\\Desktop\\Agrosential project\\Hand-Gesture-Recognition\\models\\keypoint_classifier.tflite",
+  "model_hdf5_path": "C:\\Users\\Lenovo L580\\OneDrive\\Desktop\\Agrosential project\\Hand-Gesture-Recognition\\models\\keypoint_classifier.hdf5",
+  "confusion_matrix_path": "C:\\Users\\Lenovo L580\\OneDrive\\Desktop\\Agrosential project\\Hand-Gesture-Recognition\\screenshots\\confusion_matrix.png",
+  "classification_report_text": "              precision    recall  f1-score   support\n\n        Open       0.98      1.00      0.99       381\n       Close       0.99      0.97      0.98       393\n     Pointer       0.98      0.98      0.98       339\n\n    accuracy                           0.98      1113\n   macro avg       0.98      0.98      0.98      1113\nweighted avg       0.98      0.98      0.98      1113\n",
+  "trained_at": "2026-12-30T12:42:21"
+}

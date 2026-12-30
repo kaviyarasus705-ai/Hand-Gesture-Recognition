@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache & tests
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local runtime state & IDE files
+user_config.json
+dataset/recognition_history.csv
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Unmodified upstream reference copy (attribution & LICENSE retained)
+original_reference/
